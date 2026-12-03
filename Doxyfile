@@ -1,0 +1,2 @@
+PROJECT_NAME           = "nd-speech"
+@INCLUDE = ../libstele/mk/Doxyfile
